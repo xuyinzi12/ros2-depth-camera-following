@@ -1,0 +1,16 @@
+# 串口驱动参数配置
+
+serial_bridge:
+  ros__parameters:
+    # 串口配置
+    port: "/dev/ttyACM0"
+    baudrate: 115200
+    
+    # 机器人物理参数
+    counts_per_meter: 11005.0  # 编码器每米脉冲数
+    wheel_track: 0.095         # 轮距 (米)
+    
+    # 坐标系配置
+    base_frame: "base_link"    # 机器人基座坐标系
+    odom_frame: "odom"         # 里程计坐标系
+    imu_frame: "imu_link"      # IMU坐标系

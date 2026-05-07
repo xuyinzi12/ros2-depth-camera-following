@@ -1,0 +1,20 @@
+# 视觉处理参数配置
+
+yolo_detector:
+  ros__parameters:
+    # 调试模式开关
+    debug_mode: true  # true: 发布可视化图像; false: 高性能模式
+    
+    # 模型路径 (相对路径)
+    model_path: "share/orion_vision/models/yolov8n.onnx"
+
+pose_tracker:
+  ros__parameters:
+    # PID控制参数
+    target_dist_mm: 1200.0    # 目标跟随距离 (毫米)
+    kp_linear: 0.0008         # 线性PID系数
+    kp_angular: 0.003         # 角度PID系数
+    max_linear: 0.4           # 最大线速度 (米/秒)
+    
+    # 安全参数
+    timeout_threshold: 0.5    # 超时停车阈值 (秒)

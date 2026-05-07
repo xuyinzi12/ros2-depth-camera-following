@@ -1,0 +1,42 @@
+# ROS2构建文件
+build/
+install/
+log/
+
+# Python缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 临时文件
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 模型文件 (大文件，建议使用Git LFS)
+# models/
+# *.onnx
+# *.pt
+# *.weights
+
+# 本地配置文件
+*.local.yaml
+.env
+.secrets
+
+# 日志文件
+*.log
+logs/
+
+# 编译产物
+*.so
+*.o
+*.a
+
+# IDE配置文件
+.vscode/
+.idea/
+*.code-workspace
+
